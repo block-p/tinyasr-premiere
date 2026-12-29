@@ -1,0 +1,13 @@
+{
+ "version":1,"sequence":"fixture","language":"fa","revision":1,
+ "style":{"motion":"Highlight","size":74,"color":"#ffffff","accent":"#ff8040","y":64},
+ "phrases":[
+ {"id":"p1","words":[
+ {"id":"a","original":"امروز","text":"امروز","start":100,"end":260},
+ {"id":"b","original":"با","text":"با","start":260,"end":420},
+ {"id":"c","original":"Premiere","text":"Premiere","start":420,"end":580},
+ {"id":"d","original":"Pro","text":"Pro","start":580,"end":740},
+ {"id":"e","original":"ویدیو","text":"ویدیو","start":740,"end":900},
+ {"id":"f","original":"می‌سازیم.","text":"می‌سازیم.","start":900,"end":1200}
+ ]}]
+}

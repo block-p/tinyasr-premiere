@@ -1,0 +1,37 @@
+TinyASR for Premiere Pro 0.1.0 | Local preview build
+
+This build has no trusted publisher signature. It has not been tested in
+Premiere Pro on a native Windows or macOS machine. Use a copy of your project.
+If your device policy blocks the installer, ask for a signed build.
+
+Close Premiere before installing or upgrading. Finish any active work and
+quit the TinyASR helper if it is still running.
+
+Premiere 25.0 through 25.5
+  Setup installs the CEP panel. Open Window > Extensions > TinyASR.
+  Skip the CCX file.
+
+Premiere 25.6 and newer
+  Open TinyASR.ccx and approve installation in Creative Cloud Desktop.
+  On Windows use the final setup checkbox or Start > TinyASR.
+  On macOS open /Applications/TinyASR Panel/TinyASR.ccx.
+  Restart Premiere, open a sequence, then choose Plugins > TinyASR.
+
+Allow the local helper to launch when prompted. The first transcription
+requires an internet connection to fetch the chosen speech pack. The pack is
+verified and cached. Audio and transcripts stay on your computer.
+
+For sequence or In/Out mode choose a WAV audio-only .epr preset exported
+from Premiere. For a quick test choose a local file, select English or
+Persian, transcribe, correct a word and export SRT. Add an empty unlocked
+video track for the optional ProRes overlay. Imported captions are snapshots.
+
+Removal
+  Remove the UXP panel through Creative Cloud Desktop.
+  Windows: remove TinyASR for Premiere from Installed Apps.
+  macOS: remove /Applications/TinyASR.app, /Applications/TinyASR Panel
+  and /Library/Application Support/Adobe/CEP/extensions/org.tinyasr.cep.
+  Keep the TinyASR folder in your home directory. It contains your
+  projects, presets, cached packs and linked media.
+
+Source and build notes: https://github.com/block-p/tinyasr-premiere

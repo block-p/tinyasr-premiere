@@ -1,0 +1,15 @@
+/target/
+/dist/
+/node_modules/
+.local/
+*.part
+.DS_Store
+/assets/*.gz
+*.p12
+*.pfx
+*.key
+*.pem
+*.ccx
+*.zxp
+.env*
+/assets/fonts/*.ttf

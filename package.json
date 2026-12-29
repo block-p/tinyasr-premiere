@@ -1,0 +1,22 @@
+{
+  "name": "tinyasr-premiere",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "start": "npm run build && cargo build --release && node scripts/standalone.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs && cargo test --release --locked",
+    "smoke": "npm run build && cargo build --release --locked && node tests/smoke.mjs && node tests/browser.mjs",
+    "models": "node scripts/shared-models.mjs",
+    "prebuild": "npm run models"
+  },
+  "devDependencies": {
+    "@adobe/premierepro": "27.0.0",
+    "esbuild": "0.28.2",
+    "json3": "^3.3.3",
+    "playwright-core": "1.66.1",
+    "prettier": "3.7.4",
+    "typescript": "5.9.3"
+  }
+}
